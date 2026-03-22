@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Shoppy</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+    <h1 style="text-align: center;">School Shoppy</h1>
+    <div class="tabs">
+            <a href="#home">Home</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#cart">Cart</a>
+    </div>
+    </header>
+    <main>
+        <section id="home" class="section-border">
+            <h2>Welcome to Shop Now</h2>
+            <section id="products">
+                <h2>Our Products</h2>
+            </section>
+            <section id="items">
+                <div class="grid-main"> 
+                        <div class="item" onclick="openPopup(this)"
+                            data-name="Crayons" data-price="299.00" data-img="/img/Crayons.jpg" data-qty="1">
+                            <img src="/img/Crayons.jpg" alt="Crayons" style="height:150px;width:auto;object-fit:cover;"                            >
+                            <h3>Crayons</h3>
+                            <p>₹299.00</p>
+                            <!-- <button>Add to Cart</button> -->
+                        </div>
+                        <div class="item" onclick="openPopup(this)" data-name="Notebooks" data-price="599.00" data-img="/img/notebooks.jpg" data-qty="1">
+                            <img src="/img/notebooks.jpg" alt="Notebooks" style="height:150px;width:auto;object-fit:cover;">
+                            <h3>Notebooks</h3>
+                            <p>₹599.00</p>
+                            <!-- <button>Add to Cart</button> -->
+                        </div>
+                        <div class="item" onclick="openPopup(this)" data-name="Pencil Box" data-price="699.00" data-img="/img/PencilBox.jpg">
+                            <img src="/img/PencilBox.jpg" alt="PencilBox" style="height:150px;width:auto;object-fit:cover;">
+                            <h3>Pencil Box</h3>
+                            <p>₹699.00</p>
+                            <!-- <button>Add to Cart</button> -->
+                        </div>
+                        <div class="item" onclick="openPopup(this)" data-name="Water Bottle" data-price="449.00" data-img="/img/watterBottle.jpg">
+                            <img src="/img/watterBottle.jpg" alt="Water Bottle" style="height:150px;width:auto;object-fit:cover;    ">
+                            <h3>Water Bottle</h3>
+                            <p>₹449.00</p>
+                            <!-- <button>Add to Cart</button> -->
+                            </div>  
+                        <div class="item" onclick="openPopup(this)" data-name="Backpack" data-price="1299.00" data-img="/img/backpack.jfif">
+                            <img src="/img/backpack.jfif" alt="Backpack" style="height:150px;width:auto;object-fit:cover;">
+                            <h3>Backpack</h3>
+                            <p>₹1,299.00</p>
+                            <!-- <button>Add to Cart</button> -->
+                            </div>
+                        <div class="item" onclick="openPopup(this)" data-name="Lunch Box" data-price="1499.00" data-img="/img/LunchBox.jfif">
+                           <img src="/img/LunchBox.jfif" alt=" Lunch Box" style="height:150px;width:auto;object-fit:cover;   ">
+                            <h3>Lunch Box</h3>
+                            <p>₹1,499.00</p>
+                            <!-- <button>Add to Cart</button> -->
+                            </div>
+                </div>
+
+            </section>  
+        </section>
+        <section id="offers" class="section-border">
+            <h2>Special Offers</h2>
+            <div style="text-align: right;"> <a href="#home">Home</a> </div>
+            <div class="offers">
+                <div class="offer-item">
+                    <h3>Back to School Sale</h3>
+                    <p>Get 20% off on all school supplies on check out!</p>
+                </div>
+            </div>
+        </section>  
+        <section id="contact" class="section-border">
+            <h2>Contact Us</h2>
+            <div style="text-align: right;"> <a href="#home">Home</a> </div>
+            <div class="contact-info">
+                <p>Email: info@schoolshoppy.com</p>
+                <p>Phone: 123-456-7890</p>
+            </div>
+        </section>
+        <section id="cart" class="section-border">
+            <h2>Shopping Cart</h2>
+            <div style="text-align: right;"> <a href="#home">Home</a> </div>
+            <div id="cart-items">               
+            </div>
+            <div id="cart-total">
+                <h3></h3>
+            </div>
+        </section> 
+        
+        <div id="popup" class="popup">
+            <div class="popup-content">
+                <p class="close" style="text-align: right;" onclick="closePopup()" >&times;</p>               
+                <img id="popup-img" src=""  style="height:300px;width:auto;object-fit:cover;" alt="Product Image">                
+                <h3 id="popup-name"></h3> 
+                <p id="popup-price"></p>               
+                <div id="qty" class="qty" style="text-align: center;">
+                    <p>Quantity:</p>
+                    <input style="height: 20px; width: 40px;" type="number" id="popup-qty" name="quantity" value="1" min="1">
+                    
+                </div>             
+                <button onclick="addToCart(this)">Add to Cart</button>
+                </div>                
+            </div>
+        </div>
+    </main>
+</body>
+</html>
